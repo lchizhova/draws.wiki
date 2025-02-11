@@ -1,4 +1,5 @@
-Welcome to the draws wiki!
+#Welcome to the draws wiki!
+
 flowchart TD
     A[Christmas] -->|Get money| B(Go shopping)
     B --> C{Let me think}

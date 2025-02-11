@@ -1,4 +1,6 @@
-#Welcome to the draws wiki!
+# Welcome to the draws wiki!
+
+This is a test repository for all the diagrams we want to integrate into GURU, but cannot because GURU does not support diagrams. So now we have to figure out a way out.
 
 ```mermaid
 graph TD;
